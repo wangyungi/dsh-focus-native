@@ -1,0 +1,57 @@
+{
+  "name": "dsh-focus-native",
+  "version": "1.1.0",
+  "description": "Native DSH focus guard with selectable task templates: user-approved contracts, phase tool restrictions and execution guards, automatic contract injection, and evidence-gated completion.",
+  "license": "MIT",
+  "author": "wangyungi",
+  "homepage": "https://github.com/wangyungi/dsh-focus-native#readme",
+  "bugs": {
+    "url": "https://github.com/wangyungi/dsh-focus-native/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wangyungi/dsh-focus-native.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "focus",
+    "task-contract",
+    "tool-guard",
+    "productivity"
+  ],
+  "scripts": {
+    "test": "node --test tests/core.test.mjs tests/plugin.test.mjs",
+    "prepublishOnly": "node --test tests/core.test.mjs tests/plugin.test.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "phases.js",
+    "contract.js",
+    "templates.js",
+    "output_guard.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
