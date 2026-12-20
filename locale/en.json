@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Focus guard native",
+    "description": "Runs focus mode inside DSH itself. The model can propose a task contract with focus_propose, but only your approval activates it. The contract is injected automatically into every step. DSH truly restricts and guards tools by phase: plan is read-only, execute is the only phase with file writes, shell, desktop and terminal tools, verify is read-only and accepts evidence, and answer requires every A# acceptance item to have evidence. Switch phases with /focus step or approve a model request; stop with /focus off. Built-in templates cover documentation, code, bug fixes and research: use /focus new for recommended multi-select checklists (all start checked, uncheck what does not fit and add custom lines), /focus docs|code|bugfix|research <task> for the all-defaults fast path, or let focus_propose take preset+task. State lives in the DSH process per Agent and clears on restart, plugin reload, or Agent resume. Not ported here: an enforced token budget and automatic final-answer interception; focus_validate_output validates when called. The default policy excludes subagents, workflows, scheduling and plugin installation tools, and verify cannot rerun tests (return to execute)."
+  }
+}
