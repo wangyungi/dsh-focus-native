@@ -10,8 +10,8 @@
 
 ## 安装
 
-- **npm 包名**：`dsh-focus-native`。在 DSH 的 **Plugins / 插件** 页面使用添加或搜索插件的入口输入包名安装并启用；也可以使用你的 DSH 版本提供的 `dsh plugin add` 命令。
-- **GitHub**：<https://github.com/wangyungi/dsh-focus-native>。克隆仓库后，在 DSH 的 **Plugins → Add plugin** 选择仓库目录。
+- **GitHub（当前可用）**：<https://github.com/wangyungi/dsh-focus-native>。克隆或下载仓库后，在 DSH 的 **Plugins → Add plugin** 选择仓库目录；也可使用你的 DSH 版本支持的 Git 仓库安装入口。
+- **npm（尚未发布）**：包名预留为 `dsh-focus-native`，目前还没有发布到 npm registry；请不要按 npm 安装说明操作，等维护者完成首次发布后再更新此处。
 - 需要 **DSH 0.3.0-rc.4**；`engines.dsh` 已声明。插件只有原生 JavaScript 运行时，不依赖第三方 npm 包，不需要构建步骤。安装后若工具列表没出现 `focus_propose`，刷新页面或开启新会话。
 
 ## 推荐用法：选模板并勾选
