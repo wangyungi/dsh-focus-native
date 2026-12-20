@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "专注守卫原生版",
+    "description": "在 DSH 内部直接运行专注模式。模型可用 focus_propose 起草任务契约，但必须经你批准才启用；契约自动注入每一步系统提示。DSH 按阶段真正过滤并拦截工具：plan 只读规划；execute 是唯一允许改文件、跑 shell、操作桌面和终端的阶段；verify 只读核对并接收证据；answer 要求每个 A# 验收项都有证据。用 /focus step 切换阶段，或批准模型的切换请求；/focus off 随时停止。内置写文档、写代码、修 Bug、调研评估四类模板：/focus new 打开推荐多选清单（默认全选，可取消不适合的项并补充自定义项），/focus docs|code|bugfix|research <任务> 直接用全部推荐项，或让 focus_propose 接收 preset+task。状态按 Agent 保存在当前 DSH 进程内，重启、重载插件或恢复会话即清空。原生版尚未接入强制 Token 预算和最终答案自动拦截，focus_validate_output 只在被调用时校验。默认策略不开放子代理、工作流、定时任务和安装插件工具；verify 不能重跑测试，需要时先回到 execute。"
+  }
+}
